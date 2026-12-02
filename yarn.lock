@@ -2266,14 +2266,14 @@ __metadata:
   linkType: hard
 
 "dompurify@npm:^3.0.9":
-  version: 3.3.0
-  resolution: "dompurify@npm:3.3.0"
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/d8782b10a0454344476936c91038d06c9450b3e3ada2ceb8f722525e6b54e64d847939b9f35bf385facd4139f0a2eaf7f5553efce351f8e9295620570875f002
+  checksum: 10/c992394444b553fcfbb85adeca336503d62e822d64c8b5231206367b21cd8c0679fef03fa7dea3e611fb0552ccaf4d7eb3744464107f5394ce42deaa862d4f4f
   languageName: node
   linkType: hard
 
